@@ -1,6 +1,6 @@
 # Erdős Problem #977, factorial variant: Lean 4 proof
 
-Lean-checked proof, unconditional since OpenAI's abc release on 12 Dec 2026; the Lean build against openai/math passes with standard axioms.
+Unconditional Lean proof: the abc input is a theorem of openai/math (release of 12 Dec 2026), and the Lean build passes with standard axioms. Palomar entry [PALOMAR-2026-12-09-000033](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000033) (markprizmic1-source/erdos977-abc-lean) proves the same variant with the abc conjecture as a hypothesis.
 
 **Result.** `Challenge.lean` states, and `Solution.lean` proves, the factorial variant of Erdős Problem 977 in its formal-conjectures form (`Erdos977.erdos_977.variants.factorial`, commit 599cfdf): P(n! + 1)/n → ∞, where P(m) is the greatest prime factor of m. Axioms: propext, Classical.choice, Quot.sound. `Nat.maxPrimeFac` is the Mathlib definition; `AbcCond.Erdos977.fcMaxPrimeFac_eq` proves that it equals the formal-conjectures definition at every n.
 

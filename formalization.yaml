@@ -54,6 +54,9 @@ related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjecturesForMathlib/Data/Nat/MaxPrimeFac.lean"
     relationship: "other"
     note: "formal-conjectures `Nat.maxPrimeFac`, copied verbatim as `AbcCond.Erdos977.fcMaxPrimeFac`; `fcMaxPrimeFac_eq` proves that it equals the Mathlib `Nat.maxPrimeFac`."
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000033"
+    relationship: "other"
+    note: "Palomar entry PALOMAR-2026-12-09-000033 (markprizmic1-source/erdos977-abc-lean): the same variant, Erdos977.erdos_977.variants.factorial, with the abc conjecture as a hypothesis. This repository uses the abc theorem of openai/math, with no hypothesis."
 status:
   scope: "The factorial variant of Erdős Problem 977 (`Erdos977.erdos_977.variants.factorial`), with no hypothesis. The abc input is the abc theorem of openai/math at commit 0a7d702; its import closure is copied under OAI/, with the changes listed in OAI/PATCHES.md, and built from source. Derivations.lean also proves four variants of Erdős Problem 936 from the constant form of abc (method of CrowdMath 2020, arXiv:2005.07321, and Cushing-Pascoe 2016, arXiv:1611.01192); the proof uses its lemmas, and they are not compared here."
   sorry_count: 0
